@@ -5,7 +5,16 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width,initial-scale=1.0">
     <link rel="icon" href="<%= BASE_URL %>favicon.ico">
-    <title><%= htmlWebpackPlugin.options.title %></title>
+    <title>城市道路交通时空信息服务系统</title>
+    <!-- 高德地图安全密钥配置（必须在加载API之前设置） -->
+    <script>
+      // 高德地图安全密钥配置
+      // 注意：这里的安全密钥需要与 src/config/amap.config.js 中的 securityJsCode 保持一致
+      window._AMapSecurityConfig = {
+        securityJsCode: '3fe8d5759d6bf83bc58ef26c4aa96046'
+      };
+      console.log('🔐 HTML中配置安全密钥:', window._AMapSecurityConfig.securityJsCode.substring(0, 8) + '...');
+    </script>
   </head>
   <body>
     <noscript>
